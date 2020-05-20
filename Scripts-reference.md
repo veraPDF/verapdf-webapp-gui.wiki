@@ -70,6 +70,8 @@ export AMQP_SERVER_PASSWORD=your_password
 | LOCAL_STORAGE_SERVICE_DATABASE_USER     | yes      | Username for file storage database |
 | LOCAL_STORAGE_SERVICE_DATABASE_PASSWORD | yes      | Password for file storage database |
 | LOCAL_STORAGE_SERVICE_DISK_MIN_SPACE_THRESHOLD |   | Minimal disk space which should be available to accept new file uploads. **Default:** `5GB` |
+| JOB_SERVICE_DATABASE_USER               | yes      | Username for job service database  |
+| JOB_SERVICE_DATABASE_PASSWORD           | yes      | Password for job service database  |
 | AMQP_SERVER_USER                        | yes      | Username for validation tasks queue |
 | AMQP_SERVER_PASSWORD                    | yes      | Password for validation tasks queue |
 | GUI_PORT                                |          | Port which will be mapped to web server hosting GUI and serving as API gateway. **Default:** `80` |
@@ -79,6 +81,12 @@ Once you defined required environment variables you can use the following script
 ```
 .bin/restart-docker.sh
 ```
+
+Sometimes on consequent restarts you might need to **purge the data** (e.g. if database schema has changed). You can make this using:
+```
+.bin/restart-docker.sh --clean
+```
+Be careful since it will remove all the named volumes and orphan containers in this case!
 
 ### Re-build and re-start application
 

@@ -58,6 +58,9 @@ export COMPOSE_PROJECT_NAME=veraPDF
 export LOCAL_STORAGE_SERVICE_DATABASE_USER=your_user
 export LOCAL_STORAGE_SERVICE_DATABASE_PASSWORD=your_password
 
+export JOB_SERVICE_DATABASE_USER=your_user
+export JOB_SERVICE_DATABASE_PASSWORD=your_password
+
 export AMQP_SERVER_USER=your_user
 export AMQP_SERVER_PASSWORD=your_password
 ```

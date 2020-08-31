@@ -109,5 +109,5 @@ sudo .bin/rebuild-all.sh
 ```
 
 #### Notes: 
-* Staging server is mapped to port `8001` at the moment and is proxied using another NGINX installed on the server which in addition to new app is serving the PoC version.
-* New GUI is available under https://verapdf.duallab.com/new and its API under https://verapdf.duallab.com/demo/api.
+* Staging server is mapped to port `8001` at the moment and is proxied using another NGINX installed on the server.
+* New GUI is available under https://verapdf.duallab.com/ and its API under https://verapdf.duallab.com/demo/api.
